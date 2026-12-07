@@ -25,3 +25,14 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+
+print(f"=====> Task 2: Strings <=====")
+print("Customer: ")
+print("Initials: ")
+print("Item: ")
+print("ID: ")
+
+for i in range (input):
+  range customer in customer:
+  print(input("1. Enter Customer: ")
+  print(input("2. Exit ")

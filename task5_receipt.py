@@ -34,3 +34,37 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+
+for i in range ():
+  range number in number:
+  print("Enter number: " + number)
+  print("Insufficient payment")
+
+number = %:
+for i in range ():
+  range number in number:
+  print("Enter number: " + number)
+  print("Payment OK")
+  
+print("Discount: ")
+print("Payable: ")  
+print("Subtotal: ")
+print("VAT (12%): ")
+print("Total: ")
+print("Paid: ")
+print("Change: ")
+
+for i in range ():
+  range number in number:
+  print("Enter number: ")
+  print("Exit")
+
+print("Customer: ")
+print("Initials: ")
+print("Item: ")
+print("ID: ")
+
+for i in range (input):
+  range customer in customer:
+  print(input("1. Enter Customer: ")
+  print(input("2. Exit ")

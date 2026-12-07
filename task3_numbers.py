@@ -27,3 +27,15 @@ qty = int(input())
 payment = float(input())
 
 # TODO: write your code below
+
+print(f"=====> Task 3: Numbers <=====")
+print("Subtotal: ")
+print("VAT (12%): ")
+print("Total: ")
+print("Paid: ")
+print("Change: ")
+
+for i in range ():
+  range number in number:
+  print("Enter number: ")
+  print("Exit")
