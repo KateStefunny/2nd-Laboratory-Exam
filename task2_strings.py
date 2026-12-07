@@ -24,4 +24,15 @@ item = input()
 qty = input()
 student_id = input()
 
-# TODO: write your code below
+first_name = input()
+last_name = input()
+item = input()
+price_text = input()
+qty = int(input())
+customer_type = input()
+payment = float(input())
+
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+item = item.strip().title()
+customer_type = customer_type.strip().lower()
