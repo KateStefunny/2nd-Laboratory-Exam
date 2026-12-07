@@ -17,7 +17,7 @@
 #        len(), "*" * 5, and f-strings.
 #
 # RULE: never put text inside input(). The grader types the answers for you.
-
+ 
 first_name = input()
 last_name = input()
 item = input()
@@ -25,3 +25,21 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+
+def input(name):
+    print ("juan" + first_name)
+    print ("cruz" + last_name)
+    print ("rice meal" + item)
+    print ("Item:" + qty)
+    print ("ID" + student_id)
+    print ("Initials" + "J.C")
+
+if input(first_name):
+    print ("Customer: " + first_name + last_name)
+else:
+    print ("Initials: " + "J.C")
+ 
+
+    
+
+
