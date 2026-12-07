@@ -25,3 +25,7 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+print("Customer:", first_name + last_name)
+print("Initials:", text[-3])
+print("Item:", item + qty)
+print("ID:", student_id)

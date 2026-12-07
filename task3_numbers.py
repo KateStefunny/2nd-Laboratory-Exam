@@ -27,3 +27,6 @@ qty = int(input())
 payment = float(input())
 
 # TODO: write your code below
+
+if price_text >= 200:
+ print

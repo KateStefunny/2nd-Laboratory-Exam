@@ -34,3 +34,13 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+
+print("Customer:", first_name + last_name)
+print("Item:", item)
+print("Subtotal", item = qty)
+print("Discount", price_text % qty)
+print("total", (subtotal - discount) + Vat)
+
+
+
+
