@@ -29,3 +29,31 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+
+customer_type = customer_type.strip().title()
+customer= intput(customer_type "student", customer_type"Senior")
+subtotal = total(subtotal * 0.20)
+discount=0
+
+if subtotal >= 500:
+  pass
+else:
+
+
+print(round(percentage + extra,2)
+print(round(subtotal - discount,2)
+
+if payment > amount: 
+    print("Payment OK")
+      else:
+       print("Insufficient payment")
+
+
+
+
+
+
+
+
+
+
