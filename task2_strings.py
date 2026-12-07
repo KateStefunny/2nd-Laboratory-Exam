@@ -22,6 +22,17 @@ first_name = input()
 last_name = input()
 item = input()
 qty = input()
+initials = input()
 student_id = input()
+
+clean_first = first_name.strip().title()
+clean_last = last_name.strip().title()
+clean_item = item.strip().title()
+clean_initials = initials.strip().title()
+
+print("Customer:", first_name)
+print("Initials:", initials)
+print("Item:", item)
+print("ID:", student_id)
 
 # TODO: write your code below
