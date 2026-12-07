@@ -14,7 +14,7 @@ points = int(input())
 
 if points >= 100:
     print("Silver")
-elif points >= 500:
+elif: points >= 500: # There is the bug in the elif code because there is no have ":" after points.
     print("Gold")
 else:
     print("Bronze")
