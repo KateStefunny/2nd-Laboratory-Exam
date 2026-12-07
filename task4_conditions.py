@@ -29,3 +29,17 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+
+number = %:
+for i in range ():
+  range number in number:
+  print("Enter number: " + number)
+  print("Payment OK")
+
+  print(f"=====> Task 4 Conditions <=====")
+  print("Discount: ")
+  print("Payable: ")
+
+  
+
+  
