@@ -18,4 +18,4 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
-print("oks")
+print("okss")
