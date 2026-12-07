@@ -1,6 +1,6 @@
 # Task 4: Conditions (25 points)
 #
-# Discount rules for the canteen:
+# Discout rules for the ncanteen:
 #     student            -> 10% off the subtotal
 #     senior or pwd      -> 20% off the subtotal
 #     any other customer -> no percentage discount
@@ -29,3 +29,17 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+
+customer_type = input()
+subtotal = float(input())
+payment = float(input())
+
+discount = round(percentage_discount + 25, 2)
+payable = round(subtotal - Discount, 2)
+if payment == customer_type:
+    print("Payment OK")
+else:
+    print("Insufficient payment")
+
+print(f"Discount: {discount:.2f}")
+print(f"Payable: {payable:.2f}" )
