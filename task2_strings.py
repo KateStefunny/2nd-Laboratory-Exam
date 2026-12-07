@@ -1,4 +1,4 @@
-# Task 2: Strings (15 points)
+e# Task 2: Strings (15 points)
 #
 # The first five lines read the input for you. Do not change them.
 # Then print exactly four lines. Example, if the input is:
@@ -25,3 +25,10 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+first_name = (input("Enter Your First Name: "))
+last_name = (input("Enter Your Last Name: "))
+item = (input("Enter a Item: "))
+qty = input("Enter quantity: ")
+student_id = input("Enter Your Student ID: ")
+print(int("Customer: ", first_name  + last_name))
+print("Item: ", item ,"x" + qty )
