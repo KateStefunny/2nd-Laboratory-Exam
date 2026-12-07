@@ -10,11 +10,11 @@
 #
 # Your commit message must say what the bug was (example: "Fix tier bug: ...").
 
-points = int(input())
+points = int(input()) # there is a bug becaus of "int(input()), This is a invalid literal for int(input()).
 
 if points >= 100:
     print("Silver")
-elif: points >= 500: # There is the bug in the elif code because there is no have ":" after points.
+elif points >= 500: 
     print("Gold")
 else:
     print("Bronze")
