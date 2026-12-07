@@ -34,3 +34,18 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+
+
+
+
+first_name = first_name.stip().title()
+last_name = input()
+
+
+initials= input(student_name [0] + ".", student_name [0] + ".")
+hidden_id= "*" *len(student_id[-3] student_id [-3:])
+
+print(f"Customer: {first_name} {last_name}")
+print(f"Initials: {initial}")
+print(f"Item: {item} x{quantity}")
+print(f"ID: {hidden_id}")
