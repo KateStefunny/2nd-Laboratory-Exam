@@ -18,3 +18,4 @@ elif points >= 500:
     print("Gold")
 else:
     print("Bronze")
+# git commit -m ("Fix tier bug: The bug was the 100 became first than the 500 it supposed that the 500 goes first before the 100")
