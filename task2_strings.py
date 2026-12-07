@@ -25,3 +25,23 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+
+first_name = input()
+last_name = input()
+item = input()
+qty = input()
+student_id = input()
+
+
+def name():
+    print("Costumer", first_name, last_name)
+    print("Initials:", name)
+
+def items():
+    print("Items:", items)
+
+def quantity():
+    print()
+
+def id():
+    print("ID:", id)
