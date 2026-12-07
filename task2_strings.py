@@ -35,4 +35,4 @@ print("ID: ")
 for i in range (input):
   range customer in customer:
   print(input("1. Enter Customer: ")
-  print(input("2. Ecxit ")
+  print(input("2. Exit ")
