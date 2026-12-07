@@ -29,3 +29,9 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+print(f"Customer: {first_name} {last_name}")
+print(f"Item: {item} x{qty}")
+print(f"Subtotal: {subtotal:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"VAT (12%): {vat:.2f}")
+print(f"Total: {total:.2f}")
