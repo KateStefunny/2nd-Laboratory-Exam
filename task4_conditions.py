@@ -27,5 +27,12 @@
 customer_type = input()
 subtotal = float(input())
 payment = float(input())
+if ctype == "student":
+    discount = subtotal * 0.10
+elif ctype == "senior" or ctype == "pwd":
+    discount = subtotal * 0.20
+else:
+    discount = 0.0
 
-# TODO: write your code below
+if subtotal >= 500:
+    discount += 25.0
