@@ -25,3 +25,9 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+#first_name = input().title()
+#last_name = input().title()
+#item = input().title()
+#qty = int(input().title())
+#student_id = int(input().title())
+
