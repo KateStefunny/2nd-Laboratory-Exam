@@ -23,4 +23,4 @@
 #   (paying the exact amount is OK), otherwise "Insufficient payment".
 #
 # RULE: never put text inside input(). The grader types the answers for you.
-print("ok")
+print("oks")
