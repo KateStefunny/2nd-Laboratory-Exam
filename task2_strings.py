@@ -34,11 +34,17 @@ def input(name):
     print ("ID" + student_id)
     print ("Initials" + "J.C")
 
-if input(first_name):
-    print ("Customer: " + first_name + last_name)
-else:
-    print ("Initials: " + "J.C")
- 
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+item = item.strip().title()
+
+initials = first_name[0].upper() + "." + last_name[0].upper() + "."
+masked_id = "*" * (len(student_id.strip()) - 3) + student_id.strip()[-3:]
+
+print(f"Customer: {first_name} {last_name}")
+print(f"Initials: {initials}")
+print(f"Item: {item} x{qty.strip()}")
+print(f"ID: {masked_id}")
 
     
 
