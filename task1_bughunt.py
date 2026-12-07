@@ -10,11 +10,20 @@
 #
 # Your commit message must say what the bug was (example: "Fix tier bug: ...").
 
-points = int(input())
 
-if points >= 100:
-    print("Silver")
-elif points >= 500:
-    print("Gold")
-else:
-    print("Bronze")
+#added try - except for input validation
+try:
+    #added a place holder inside the input()
+    points = int(input("Enter points: "))
+
+    #added points <= 499 for silver identification ana "and" keyword
+    if points >= 100 and points <= 499:
+        print("Silver")
+    elif points >= 500:
+        print("Gold")
+    elif points >= 0 and points <= 99: #changed else into elif for 0-99 points
+        print("Bronze")
+    else:
+        print("Invalid Points. Enter only positive numbers/points.") #Invalid for negatives
+except ValueError:
+    print("Invalid Input! Enter numbers only.")

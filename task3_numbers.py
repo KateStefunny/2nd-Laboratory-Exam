@@ -22,8 +22,39 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
-price_text = input()
-qty = int(input())
-payment = float(input())
-
 # TODO: write your code below
+try:
+    price_text = input().upper()
+    if price_text[0] != "P": # added a "P" validation, if no P then invalid.
+        print("Price input must start at 'P' (P100). Try again.")
+    else:
+        price = int(price_text[1:]) # changed string to int, disregarded the "P" and the rest turns to integer.
+        qty = int(input())
+        if qty <= 0:
+            print("Quantity must not be negative.")
+        else:
+            payment = float(input())
+            if payment <= 0:
+                print("Payment must not be negative.")
+                
+except ValueError:
+    print("Input must be in correct data type.")
+else:
+    #Calculations with ZeroDivisionError
+    try:
+        subtotal = price * qty
+        vat = subtotal * 0.12
+        total = subtotal + vat
+        change = payment - total
+
+        total_centavos = round(change * 100)
+        pesos = total_centavos // 100
+        centavos = total_centavos % 100
+
+        print(f"Subtotal: {subtotal}")
+        print(f"VAT (12%): {vat}")
+        print(f"Total: {total}")
+        print(f"Change: {pesos} pesos and {centavos} centavos")
+    
+    except ZeroDivisionError:
+        print("Some calculations cannot be devided to 0.")
