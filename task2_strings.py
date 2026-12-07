@@ -24,4 +24,19 @@ item = input()
 qty = input()
 student_id = input()
 
-# TODO: write your code below
+price = float(price_text.replace("P", "").replace(",", ""))
+subtotal = price * qty
+
+if customer_type == "student":
+    discount = subtotal * 0.10
+elif customer_type == "senior" or customer_type == "pwd":
+    discount = subtotal * 0.20
+else:
+    discount = 0
+
+if subtotal >= 500:
+    discount = discount + 25
+
+discount = round(discount, 2)
+vat = round((subtotal - discount) * 0.12, 2)
+total = round((subtotal - discount) + vat, 2)
