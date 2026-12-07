@@ -34,3 +34,42 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+
+#1
+clean_first = first_name.strip().title()
+clean_last = last_name.strip().title()
+clean_item = item.strip().title()
+clean_qty = qty.strip()
+clean_id = student_id.strip()
+
+masked_id = "*" * (len(clean_id) - 3) + clean_id[-3:]
+
+print(f"Customer: {clean_first} {clean_last}")
+print(f"Initials: {clean_first[0]}.{clean_last[0]}.")
+print(f"Item: {clean_item} x{clean_qty}")
+print(f"ID: {masked_id}")
+
+#4
+
+clean_type = customer_type.strip().lower()
+
+if clean_type == "student":
+    discount = subtotal * 0.10
+elif clean_type == "senior" or clean_type == "pwd":
+        discount = subtotal * 0.20
+else:
+    discount = 0.0
+
+if subtotal >= 500:
+    discount += 25.0
+
+discount = round(discount, 2)
+payable = round(subtotal - discount, 2)
+
+print(f"Discount: {discount:.2f}")
+print(f"Payable: {payable:.2f}")
+
+if payment >= payable:
+    print("Payment OK")
+else:
+    print("Insufficient payment")
