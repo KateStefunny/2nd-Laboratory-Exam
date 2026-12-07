@@ -24,7 +24,6 @@
 #       Insufficient payment
 #
 # RULE: never put text inside input(). The grader types the answers for you.
-
 first_name = input()
 last_name = input()
 item = input()
@@ -33,4 +32,43 @@ qty = int(input())
 customer_type = input()
 payment = float(input())
 
+clean_first = first_name.strip().title()
+clean_last = last_name.strip().title()
+clean_item = item.strip().title()
+ctype = customer_type.strip().lower()
+
+price = float(price_text.replace("P", "").replace(",", "").strip())
+subtotal = round(price * qty, 2)
+
+if ctype == "student":
+    discount = subtotal * 0.10
+elif ctype == "senior" or ctype == "pwd":
+    discount = subtotal * 0.20
+else:
+    discount = 0.0
+
+if subtotal >= 500:
+    discount += 25.0
+
+discount = round(discount, 2)
+discounted_amount = round(subtotal - discount, 2)
+vat = round(discounted_amount * 0.12, 2)
+total = round(discounted_amount + vat, 2)
+
+print(f"Customer: {clean_first} {clean_last}")
+print(f"Item: {clean_item} x{qty}")
+print(f"Subtotal: {subtotal:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"VAT (12%): {vat:.2f}")
+print(f"Total: {total:.2f}")
+
+if payment >= total:
+    change = round(payment - total, 2)
+    total_centavos = int(round(change * 100))
+    pesos = total_centavos // 100
+    centavos = total_centavos % 100
+    print(f"Paid: {payment:.2f}")
+    print(f"Change: {pesos} pesos and {centavos} centavos")
+else:
+    print("Insufficient payment")
 # TODO: write your code below
