@@ -29,3 +29,6 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+
+for i in range(i, customer_type):
+    print
