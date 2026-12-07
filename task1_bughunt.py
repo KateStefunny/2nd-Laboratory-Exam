@@ -12,9 +12,9 @@
 
 points = int(input())
 
-if points >= 100:
+if  points >= 500:    
+    print("Gold") 
+   elif points >= 100:     #(wrong uses of if else statement)
     print("Silver")
-elif points >= 500:
-    print("Gold")
 else:
     print("Bronze")
