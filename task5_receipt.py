@@ -35,7 +35,6 @@ payment = float(input())
 
 # TODO: write your code below
 
-number = 
 for i in range ():
   range number in number:
   print("Enter number: " + number)
@@ -46,6 +45,26 @@ for i in range ():
   range number in number:
   print("Enter number: " + number)
   print("Payment OK")
-  print(f"=====> Task 4 Conditions <=====")
-  print("Discount: ")
-  print("Payable: ")  
+  
+print("Discount: ")
+print("Payable: ")  
+print("Subtotal: ")
+print("VAT (12%): ")
+print("Total: ")
+print("Paid: ")
+print("Change: ")
+
+for i in range ():
+  range number in number:
+  print("Enter number: ")
+  print("Exit")
+
+print("Customer: ")
+print("Initials: ")
+print("Item: ")
+print("ID: ")
+
+for i in range (input):
+  range customer in customer:
+  print(input("1. Enter Customer: ")
+  print(input("2. Exit ")
