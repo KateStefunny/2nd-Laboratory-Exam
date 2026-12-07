@@ -34,3 +34,20 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+
+def input(name):
+    print ("juan" + first_name)
+    print ("cruz" + last_name)
+    print ("rice meal" + item)
+    print ("Item:" + qty)
+ 
+
+first_name = first_name.strip().title()
+last_name = last_name.strip().title()
+item = item.strip().title()
+
+initials = first_name[0].upper() + "." + last_name[0].upper() + "."
+
+print(f"Customer: {first_name} {last_name}")
+print(f"Initials: {initials}")
+print(f"Item: {item} x{qty.strip()}")
