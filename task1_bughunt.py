@@ -10,11 +10,14 @@
 #
 # Your commit message must say what the bug was (example: "Fix tier bug: ...").
 
-points = int(input())
-
-if points >= 100:
-    print("Silver")
-elif points >= 500:
-    print("Gold")
+points = int(input("Enter number of points:"))
+#The bug was ("points = int(input") doesnt have any input so I add "Enter number of points"
+if points >= 500:#The bug was(it should be >=500 instead of >=100)
+    medal = "Gold"#THe bus was (i replace the print into medal and turn into gold )
+elif points >= 100:#This bug was(i replace the 500 into 100)
+    medal = "Silver"#This bug was (I replace gold into Silver)
 else:
-    print("Bronze")
+    medal = "Bronze"#Nothing changes
+
+print("Students POints", [points])#I add this so the points will be print with the medal status
+print ("Your Medal Tier is: ", [medal])#The bug was (i put this so the status of the medal will ber known)

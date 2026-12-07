@@ -27,3 +27,12 @@ qty = int(input())
 payment = float(input())
 
 # TODO: write your code below
+price_text = input("Enter Price: ")
+qty = int(input("Enter quantity: "))
+
+def subtotal(total):
+  print ("Subtotal: ", price_text * qty)
+
+payment = float(input("Enter Payment: "))
+
+
