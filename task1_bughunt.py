@@ -12,18 +12,11 @@
 
 points = int(input())
 
-if points >= 100:
-    print("Silver")
-elif points >= 500:
+if points >= 500:
     print("Gold")
+elif points >= 100:
+    print("Silver")
 else:
     print("Bronze")
-points = int(input("Please Enter Your Points"))
 
-if points >= 100:
-    print("Silver")
-elif points >= 500:
-    print("Gold")
-else:
-    print("Bronze")
-    #Tier bug only the points = int(input()) there is no value in input    
+
