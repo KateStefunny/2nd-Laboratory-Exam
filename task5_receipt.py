@@ -34,3 +34,41 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+first_clean = first_name.strip().title()
+last_clean = last_name.strip().title()
+item_clean = item.strip().title()
+
+price = float(price_text.replace("P", "").replace(",", "").strip())
+subtotal = round(price * qty, 2)
+
+ctype = customer_type.strip().lower()
+if ctype == "student":
+    pct_discount = subtotal * 0.10
+elif ctype == "senior" or ctype == "pwd":
+    pct_discount = subtotal * 0.20
+else:
+    pct_discount = 0.0
+
+extra_discount = 25.0 if subtotal >= 500 else 0.0
+discount = round(pct_discount + extra_discount, 2)
+
+after_discount = round(subtotal - discount, 2)
+vat = round(after_discount * 0.12, 2)
+total = round(after_discount + vat, 2)
+
+print(f"Customer: {first_clean} {last_clean}")
+print(f"Item: {item_clean} x{qty}")
+print(f"Subtotal: {subtotal:.2f}")
+print(f"Discount: {discount:.2f}")
+print(f"VAT (12%): {vat:.2f}")
+print(f"Total: {total:.2f}")
+
+if payment < total:
+    print("Insufficient payment")
+else:
+    change = round(payment - total, 2)
+    centavos_total = round(change * 100)
+    pesos = centavos_total // 100
+    centavos = centavos_total % 100
+    print(f"Paid: {payment:.2f}")
+    print(f"Change: {pesos} pesos and {centavos} centavos")
