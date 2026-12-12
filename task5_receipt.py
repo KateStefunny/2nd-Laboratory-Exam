@@ -25,12 +25,4 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
-first_name = input()
-last_name = input()
-item = input()
-price_text = input()
-qty = int(input())
-customer_type = input()
-payment = float(input())
-
-# TODO: write your code below
+print("okss")

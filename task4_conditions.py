@@ -23,9 +23,4 @@
 #   (paying the exact amount is OK), otherwise "Insufficient payment".
 #
 # RULE: never put text inside input(). The grader types the answers for you.
-
-customer_type = input()
-subtotal = float(input())
-payment = float(input())
-
-# TODO: write your code below
+print("okss")
