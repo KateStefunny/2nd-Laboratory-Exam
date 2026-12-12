@@ -24,8 +24,32 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
+
+
+
+
+# TODO: write your code below
 customer_type = input()
 subtotal = float(input())
 payment = float(input())
 
-# TODO: write your code below
+clean_type = customer_type.strip().lower()
+
+if clean_type == "student":
+    rate = 0.10
+elif clean_type in ("senior", "pwd"):
+    rate = 0.20
+else:
+    rate = 0.0
+
+extra = 25.0 if subtotal >= 500 else 0.0
+discount = round((subtotal * rate) + extra, 2)
+payable = round(subtotal - discount, 2)
+
+print(f"Discount: {discount:.2f}")
+print(f"Payable: {payable:.2f}")
+
+if payment >= payable:
+    print("Payment OK")
+else:
+    print("Insufficient payment")
