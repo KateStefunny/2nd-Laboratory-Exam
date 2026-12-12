@@ -10,11 +10,11 @@
 #
 # Your commit message must say what the bug was (example: "Fix tier bug: ...").
 
-points = int(input())
+points = int(input("enter points : "))
 
-if points >= 100:
-    print("Silver")
-elif points >= 500:
+if points >= 500 :
     print("Gold")
-else:
-    print("Bronze")
+elif points >= 100 :
+    print("silver")
+else :
+    print("bronze")
