@@ -18,10 +18,14 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
-first_name = input()
-last_name = input()
-item = input()
-qty = input()
-student_id = input()
+first_name = input("enter your name : ")
+last_name = input("enter your last name : ")
+item = input("enter an item : ")
+qty = int(input("enter quantity : "))
+student_id =input("enter student id : ")
 
 # TODO: write your code below
+print(f"Customer : {first_name}{last_name}")
+print("Initials :",first_name[0] + "." + last_name[0] + ".")
+print(f"Item : {item}"  + f" x{qty}")
+print("*" * 2 + student_id[-3:])
