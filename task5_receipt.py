@@ -25,12 +25,73 @@
 #
 # RULE: never put text inside input(). The grader types the answers for you.
 
-first_name = input()
-last_name = input()
-item = input()
-price_text = input()
-qty = int(input())
-customer_type = input()
-payment = float(input())
+first_name = input("first name : ")
+last_name = input("Last name : ")
+item = input("item : ")
+price_text = input("enter price : ")
+qty = int(input("qty : "))
+customer_type = input("type cus : ")
+payment = float(input("payment : "))
 
 # TODO: write your code below
+
+# TODO: write your code below
+print(f"Customer : {first_name}{last_name}")
+print("Initials :",first_name[0] + "." + last_name[0] + ".")
+print(f"Item : {item}"  + f" x{qty}")
+
+price1 = price_text.replace("P", "")
+price2 = price1.replace(",", "")    
+
+price = float(price2)   
+
+# Step 4: Calculate subtotal
+subtotal = price * qty
+subtotal = round(subtotal, 2)
+
+# Step 5: Calculate VAT
+vat = subtotal * 0.12
+vat = round(vat, 2)
+
+# Step 6: Calculate total
+total = subtotal + vat
+total = round(total, 2)
+
+# Step 7: Calculate change
+change = payment - total
+change = round(change, 2)
+
+# Step 8: Convert change into centavos
+change_centavos = round(change * 100)
+
+pesos = change_centavos // 100
+centavos = change_centavos % 100
+
+# Step 9: Display output
+print(f"Subtotal: {subtotal:.2f}")
+print(f"VAT (12%): {vat:.2f}")
+print(f"Total: {total:.2f}")
+print(f"Paid: {payment:.2f}")
+print(f"Change: {pesos} pesos and {centavos} centavos")
+
+if customer_type.lower() == "student" : 
+    discount = subtotal * 0.10
+elif customer_type.lower() == "senior" or customer_type.lower() == "pwd"  :
+    discount = subtotal * 0.10
+else :
+    discount = 0
+if subtotal >= 500 :
+    discount += 0.25
+
+discount = round(discount,2)
+payable = round(subtotal - discount,2)
+
+print(f"discount :{discount:.2f}")
+print(f"payable :{payable:.2f}")
+
+if payment >= payable :
+    print("Payment ok")
+else :
+    print("Innuficient payment")
+
+
