@@ -29,3 +29,22 @@ subtotal = float(input())
 payment = float(input())
 
 # TODO: write your code below
+ctype = customer_type.strip().lower()
+
+if ctype == "student":
+    pct_discount = subtotal * 0.10
+elif ctype == "senior" or ctype == "pwd":
+    pct_discount = subtotal * 0.20
+else:
+    pct_discount = 0.0
+
+extra_discount = 25.0 if subtotal >= 500 else 0.0
+
+discount = round(pct_discount + extra_discount, 2)
+payable = round(subtotal - discount, 2)
+
+status = "Payment OK" if payment >= payable else "Insufficient payment"
+
+print(f"Discount: {discount:.2f}")
+print(f"Payable: {payable:.2f}")
+print(status)
