@@ -34,3 +34,61 @@ customer_type = input()
 payment = float(input())
 
 # TODO: write your code below
+print(f"Customer : {first_name.strip()} {last_name}")
+print(f"Initials : {first_name.strip()[0]}.{last_name.strip()[0]}.")
+print(f"item : {item.strip()} x{qty}")
+
+price_text = price_text.replace("p", "")
+price_text = price_text.replace(",", "")
+price_text =float(price_text)
+
+# TODO: write your code below
+
+subtotal = price_text * qty
+subtotal = round(subtotal,2)
+
+discount = subtotal * 0.12 
+discount = round(discount,2)
+
+sub = subtotal + discount
+
+total = payment - sub
+total = round(total,2)
+
+pesos = int(total)
+
+change = round((total - pesos)*100)
+
+print(f"subtotal : {subtotal:.2f}")
+print(f"VAT (12%) : {discount:.2f}")
+print(f"Total : {sub:.2f}")
+print(f"Paid : {payment:.2f}")
+print(f"Change :{pesos} pesos and {change} centavos")
+
+discount = 0
+
+if customer_type.lower() == "seinor" or customer_type.lower() == "pwd" :
+    discount = subtotal * 0.20
+elif customer_type.lower() == "student" :
+    discount = subtotal * 0.10
+
+if subtotal >= 500 :
+    discount += 25
+
+discount = round(discount,2)
+
+payable = subtotal - discount
+payable = round(payable,2)
+
+if payment >= payable :
+    status = "payment ok"
+else :
+    status = "inufficient payment"
+
+
+print(f"\ndiscount : {discount:.2f}\n"
+      f"payable : {payable:.2f}")
+print(status)
+
+
+
