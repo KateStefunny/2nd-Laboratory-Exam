@@ -25,3 +25,7 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+print(f"Customer :{first_name.strip()}{last_name}")
+print(f"Initials :{first_name.strip()[0]}.{last_name.strip()[0]}.")
+print(f"item :{item.strip()} x{qty.strip()}")
+print("*" * 5 + student_id.strip()[-3:])
