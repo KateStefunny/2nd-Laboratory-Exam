@@ -25,3 +25,14 @@ qty = input()
 student_id = input()
 
 # TODO: write your code below
+fn = first_name.strip().title()
+ln = last_name.strip().title()
+it = item.strip().title()
+q = qty.strip()
+sid = student_id.strip()
+masked_id = ("*" * max(0, len(sid) - 3)) + sid[-3:]
+
+print(f"Customer: {fn} {ln}")
+print(f"Initials: {fn[0].upper()}.{ln[0].upper()}.")
+print(f"Item: {it} x{q}")
+print(f"ID: {masked_id}")
