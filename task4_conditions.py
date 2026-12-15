@@ -28,4 +28,31 @@ customer_type = input()
 subtotal = float(input())
 payment = float(input())
 
-# TODO: write your code below
+# TODO: write your code 
+
+discount = 0
+
+if customer_type.lower() == "seinor" or customer_type.lower() == "pwd" :
+    discount = subtotal * 0.20
+elif customer_type.lower() == "student" :
+    discount = subtotal * 0.10
+
+if subtotal >= 500 :
+    discount += 25
+
+discount = round(discount,2)
+
+payable = subtotal - discount
+payable = round(payable,2)
+
+if payment >= payable :
+    status = "payment ok"
+else :
+    status = "inufficient payment"
+
+
+print(f"\ndiscount : {discount:.2f}\n"
+      f"payable : {payable:.2f}")
+print(status)
+
+
